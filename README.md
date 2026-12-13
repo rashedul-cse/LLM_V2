@@ -2,7 +2,7 @@
 
 **Release:** v2.0.0  
 **Evidence cut-off:** 12 December 2026  
-**Repository:** https://github.com/rashedul-cse/LLM_Agent  
+**Repository:** https://github.com/rashedul-cse/LLM_V2  
 **Author:** Md Rashedul Islam, Deakin University
 
 This repository contains the evidence, search records, coding decisions, retrospective MEIRC mappings, and lightweight proof-of-concept supporting the revised survey:
