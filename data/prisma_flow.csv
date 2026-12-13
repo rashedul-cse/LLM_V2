@@ -1,0 +1,11 @@
+Stage,Count,Detail
+Focused database records identified (S1-S6),1677,"IEEE Xplore; ACM Digital Library; Scopus; Web of Science"
+Other-method records identified,77,"72 submitted/refresh full-text studies + 3 S7-only candidates + 2 archive-only candidates"
+Duplicates removed,1256,"1,250 within/cross-database + 6 cross-source duplicates"
+Records screened,498,"Title/abstract screening"
+Records excluded,402,"196 secondary/non-primary; 167 no persistent state; 18 no security/forensic relevance; 17 adjacent/background; 4 static RAG boundary"
+Reports sought,96,"All potentially eligible reports"
+Reports not retrieved,1,"MemoryShield"
+Full-text reports assessed,95,"Eligibility confirmed from full text"
+Full-text exclusions,3,"2 no direct security/forensic contribution; 1 static/operator-curated RAG boundary"
+Core studies included,92,"40 attack/failure; 34 defence/system; 18 benchmark"

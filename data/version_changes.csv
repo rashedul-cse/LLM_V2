@@ -1,0 +1,11 @@
+﻿ID,Study,Submitted / earlier state,Revision state,Action
+14,InjecMEM,Preprint/OpenReview identity,COLM 2026 / arXiv 2608.23471,Merged as one study; current publication identity used.
+17,Trojan Hippo,Earlier attack/preprint framing,Trojan Hippo Bench; workshop; benchmark role,Role/status refreshed from final version.
+21,Zombie Agents,Preprint,Lifelong Agent Workshop @ ICLR 2026,Publication status refreshed.
+24,Visual Inception,Preprint,ACL 2026 long paper,Publication status refreshed.
+31,Earlier title/metadata,MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents; CCS 2026,Current published identity used.,
+42,A-MemGuard,Preprint,ICML 2026,Publication status refreshed.
+61,CIMemories,Preprint,ICLR 2026,Publication status refreshed.
+66,MemSyco-Bench,Preprint,NeurIPS 2026 PALM workshop,Publication status refreshed.
+67,AgentLAB,Preprint,ICML 2026 / PMLR 306,Final proceedings version used.
+70,Defense Effectiveness Across Architectural Layers; earlier version; Causal=P,"Injection-Execution Dissociation, v6; Causal=Y",Re-read current version; title and code updated from mechanistic component-ablation evidence.,

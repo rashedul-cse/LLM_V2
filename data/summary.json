@@ -1,0 +1,32 @@
+{
+  "release_version": "2.0.0",
+  "evidence_cutoff": "2026-12-12",
+  "core_studies": 92,
+  "roles": {
+    "Attack/failure": 40,
+    "Benchmark": 18,
+    "Defence/system": 34
+  },
+  "publication_status": {
+    "Peer-reviewed": 32,
+    "Preprint": 53,
+    "Workshop": 7
+  },
+  "explicit_yes_counts": {
+    "provenance_lineage": 24,
+    "source_attribution": 29,
+    "causal_reconstruction": 28,
+    "blast_radius": 25,
+    "recovery": 13
+  },
+  "capability_decisions": 460,
+  "attack_failure_forensic_effect_rows": 40,
+  "attack_failure_meirc_rows": 40,
+  "formal_search_family_hits_s1_s6": 1677,
+  "s7_family_hits": 2116,
+  "records_screened": 498,
+  "reports_sought": 96,
+  "reports_not_retrieved": 1,
+  "full_text_reports_assessed": 95,
+  "full_text_exclusions": 3
+}

@@ -1,0 +1,32 @@
+[PASS] Core study count — observed=92, expected=92
+[PASS] Role counts — observed={'Attack/failure': 40, 'Benchmark': 18, 'Defence/system': 34}
+[PASS] Publication-status counts — observed={'Peer-reviewed': 32, 'Preprint': 53, 'Workshop': 7}
+[PASS] Explicit Yes count — Provenance / lineage — observed=24, expected=24
+[PASS] Explicit Yes count — Source attribution — observed=29, expected=29
+[PASS] Explicit Yes count — Causal reconstruction — observed=28, expected=28
+[PASS] Explicit Yes count — Blast-radius analysis — observed=25, expected=25
+[PASS] Explicit Yes count — Recovery support — observed=13, expected=13
+[PASS] Capability evidence row count — observed=460, expected=460
+[PASS] Capability evidence uniqueness — unique study×capability pairs=460
+[PASS] Five evidence rows per core study — studies=92
+[PASS] Forensic-effect rows — observed=40, expected=40
+[PASS] MEIRC mapping rows — observed=40, expected=40
+[PASS] S1-S6 family-level search total — observed=1677
+[PASS] S7 sensitivity total — observed=2116
+[PASS] New full-text includes — observed=20, expected=20
+[PASS] New full-text exclusions — observed=3, expected=3
+[PASS] Unretrieved report — observed=1, expected=1
+[PASS] PRISMA — Focused database records identified (S1-S6) — observed=1677, expected=1677
+[PASS] PRISMA — Other-method records identified — observed=77, expected=77
+[PASS] PRISMA — Duplicates removed — observed=1256, expected=1256
+[PASS] PRISMA — Records screened — observed=498, expected=498
+[PASS] PRISMA — Records excluded — observed=402, expected=402
+[PASS] PRISMA — Reports sought — observed=96, expected=96
+[PASS] PRISMA — Reports not retrieved — observed=1, expected=1
+[PASS] PRISMA — Full-text reports assessed — observed=95, expected=95
+[PASS] PRISMA — Full-text exclusions — observed=3, expected=3
+[PASS] PRISMA — Core studies included — observed=92, expected=92
+[PASS] Forensic-effect attack ID coverage — effects=40, attacks=40
+[PASS] MEIRC attack ID coverage — MEIRC=40, attacks=40
+
+ALL CHECKS PASSED

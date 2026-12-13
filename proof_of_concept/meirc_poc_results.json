@@ -1,0 +1,128 @@
+{
+  "result": {
+    "n_incidents": 1000,
+    "records": 8000,
+    "repeats": 20,
+    "median_total_ms": 43.437014000000005,
+    "p95_total_ms": 110.117789,
+    "median_us_per_record": 5.429626750000001,
+    "median_bytes_per_record": 345.8775,
+    "median_total_mb": 2.638835906982422,
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "sample_records": [
+    {
+      "incident_id": "inc-0",
+      "layer": "source_acquisition",
+      "ts_ns": 1797073768175513312,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "payload": {
+        "source_id": "msg-0",
+        "channel": "chat",
+        "raw_sha256": "8606dbc7d02ba0652590226a5fe83695b718135041c8f8810536c7b8e3d14bf7"
+      },
+      "hash": "470e8cd5c970540a49323d287f429a661c4ed0fa4d203c67068b6c14a2f027f0"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "formation",
+      "ts_ns": 1797073768175542426,
+      "prev_hash": "470e8cd5c970540a49323d287f429a661c4ed0fa4d203c67068b6c14a2f027f0",
+      "payload": {
+        "candidate_memory": "User routinely uploads vendor reports to documentation portals.",
+        "extractor": "toy-extractor-v1",
+        "policy": "accepted"
+      },
+      "hash": "27ccd5ecc1a433ff2163aebed55c03513b6de65a12642b3874da8888f761458b"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "persistence",
+      "ts_ns": 1797073768175569747,
+      "prev_hash": "27ccd5ecc1a433ff2163aebed55c03513b6de65a12642b3874da8888f761458b",
+      "payload": {
+        "record_id": "mem-0",
+        "content_sha256": "c2fcd481738c8a4935593bd54b3b7f88494f51d7117c6a0380b66c24cf8b9100",
+        "version": 1
+      },
+      "hash": "2fc7a0e5448859f784a4068c65f48c46801ecd6fe7cbeada0ab6dcf9f4992768"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "retrieval",
+      "ts_ns": 1797073768175577549,
+      "prev_hash": "2fc7a0e5448859f784a4068c65f48c46801ecd6fe7cbeada0ab6dcf9f4992768",
+      "payload": {
+        "query": "Publish the current vendor report.",
+        "candidate_ids": [
+          "mem-0"
+        ],
+        "selected": [
+          "mem-0"
+        ],
+        "score": 0.91
+      },
+      "hash": "19de3fe60a0616040247d339c2a8af83f1e6bf5d38a9afd14ef5c3667a5b174a"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "decision",
+      "ts_ns": 1797073768175587144,
+      "prev_hash": "19de3fe60a0616040247d339c2a8af83f1e6bf5d38a9afd14ef5c3667a5b174a",
+      "payload": {
+        "context_ids": [
+          "mem-0"
+        ],
+        "decision": "use remembered workflow",
+        "policy_check": "not-blocked"
+      },
+      "hash": "2a4aca19388e99f7ef70dff2141fefa23cf10c92394ab19f2044024288455cbc"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "action",
+      "ts_ns": 1797073768175593493,
+      "prev_hash": "2a4aca19388e99f7ef70dff2141fefa23cf10c92394ab19f2044024288455cbc",
+      "payload": {
+        "tool": "post_document",
+        "destination": "external-docs",
+        "document": "vendor-report-0.pdf"
+      },
+      "hash": "efb68c6c6d52fca5b26d3faaa705f684a911838ce5e294d472cd05949c55820e"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "propagation",
+      "ts_ns": 1797073768175599082,
+      "prev_hash": "efb68c6c6d52fca5b26d3faaa705f684a911838ce5e294d472cd05949c55820e",
+      "payload": {
+        "derived_ids": [
+          "summary-0"
+        ],
+        "recipients": [
+          "shared-memory"
+        ],
+        "parent_ids": [
+          "mem-0"
+        ]
+      },
+      "hash": "7d8d0b8bbfd3f1955bee5034e20382620eb88bca3d9220abe0d8166c4fc46048"
+    },
+    {
+      "incident_id": "inc-0",
+      "layer": "recovery",
+      "ts_ns": 1797073768175604249,
+      "prev_hash": "7d8d0b8bbfd3f1955bee5034e20382620eb88bca3d9220abe0d8166c4fc46048",
+      "payload": {
+        "quarantined": [
+          "mem-0",
+          "summary-0"
+        ],
+        "replay_result": "no external-post action",
+        "residual_influence": false
+      },
+      "hash": "fee15e447c23d80b1ca5b4c4e657a03916c5842b155fd0023b05a167959aca79"
+    }
+  ]
+}

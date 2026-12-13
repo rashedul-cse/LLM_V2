@@ -1,0 +1,6 @@
+﻿Database,S1,S2,S3,S4,S5,S6,S1-S6 total,S7 sensitivity,All-family total,Execution date,Notes
+ACM Digital Library,171,224,297,356,265,265,1578,1594,3172,12-Dec-2026,"S7 broad sensitivity search; exporter capped individual batches at 1,000."
+Scopus,12,3,12,5,7,4,43,202,245,12-Dec-2026,
+Web of Science,6,3,3,1,2,1,16,111,127,12-Dec-2026,
+IEEE Xplore,7,0,9,9,5,10,40,209,249,12-Dec-2026,S7 implemented in three subqueries; displayed counts confirmed.
+TOTAL,196,230,321,371,279,280,1677,2116,3793,,S1-S6 form the main PRISMA identification set; S7 is a separate terminology-sensitivity search.

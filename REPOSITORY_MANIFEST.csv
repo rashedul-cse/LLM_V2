@@ -1,0 +1,41 @@
+﻿path,description,bytes
+.gitignore,Common generated/local files excluded from version control.,45
+.zenodo.json,Zenodo metadata for v2.0.0 with publication date 2026-12-12.,958
+CITATION.cff,GitHub citation metadata; DOI intentionally absent until minted.,552
+CODEBOOK.md,"Operational capability, forensic-effect and MEIRC coding definitions.",2559
+GITHUB_UPLOAD_INSTRUCTIONS.md,Steps to replace the stale 43-study public repository and create the v2.0.0 release.,1806
+METHODS.md,"Search, screening, eligibility, version-freezing and coding methods.",3725
+README.md,"Repository overview, scope, counts, file map, reproducibility statement and DOI status.",5843
+RELEASE_NOTES.md,v2.0.0 changes relative to the earlier repository state.,1351
+data/capability_evidence_460.csv,"All 460 study×capability decisions with identifiers, locators, evidence notes and rationales.",300004
+data/core_studies_92.csv,Authoritative 92-study census with role/status/capability codes and identifiers.,15471
+data/forensic_effects_40.csv,Forensic-effect coding for all 40 attack/failure studies.,4355
+data/meirc_mapping_40.csv,Eight-layer MEIRC mapping for all 40 attack/failure studies.,4631
+data/prisma_flow.csv,Final PRISMA-ScR stage counts.,887
+data/summary.json,Machine-readable final corpus and search summary.,768
+data/version_changes.csv,Version/title/status/role changes resolved during revision.,1162
+evidence/Persistent_Memory_LLM_Agents_FINAL_PRISMA_Evidence_92.xlsx,Formatted master evidence workbook.,318175
+figures/PRISMA_ScR_Flow_Final_92.drawio,Editable diagrams.net PRISMA-ScR flow.,8000
+figures/PRISMA_ScR_Flow_Final_92.pdf,Vector PRISMA-ScR flow.,31756
+figures/PRISMA_ScR_Flow_Final_92.png,Raster PRISMA-ScR flow.,311626
+independent_coding/INDEPENDENT_CODER_PACKET.md,Blinded optional 12-study second-coder instructions.,2802
+independent_coding/second_coder_template.csv,Blank machine-readable second-coder sheet.,1032
+metadata/AI_USE_STATEMENT.md,AI-assisted tooling disclosure matching the manuscript.,766
+metadata/DOI_INSERTION_CHECKLIST.md,Post-mint DOI insertion steps.,496
+proof_of_concept/__pycache__/meirc_poc.cpython-313.pyc,Supporting release file.,5817
+proof_of_concept/meirc_poc.py,Standalone canonical-JSON/SHA-256 MEIRC reference logger and benchmark.,3314
+proof_of_concept/meirc_poc_results.json,Reported PoC results and sample eight-layer record chain.,4057
+search/README.md,Search-record notes including ACM S7 export-cap documentation.,1322
+search/full_text_decisions.csv,"20 new inclusions, 3 full-text exclusions and 1 unretrieved report.",5187
+search/raw/ACM_S7_2026_export_capped_1000.bib,Raw database/export file retained for search auditability.,1961407
+search/raw/ACM_S7_pre2026_export_528.bib,Raw database/export file retained for search auditability.,906091
+search/raw/ACM_S7_repeat_export_first1000.bib,Raw database/export file retained for search auditability.,2060625
+search/raw/ACM_raw_export.zip,Raw database/export file retained for search auditability.,1240525
+search/raw/IEEE_raw_export.zip,Raw database/export file retained for search auditability.,211136
+search/raw/Scopus_raw_export.zip,Raw database/export file retained for search auditability.,307505
+search/raw/Web_of_Science_raw_export.zip,Raw database/export file retained for search auditability.,164013
+search/s7_sensitivity_candidates.csv,Three direct S7-only candidates progressed to full text.,4864
+search/search_log.csv,Database-level S1–S7 search counts and execution notes.,598
+search/title_abstract_screening_s1_s6.csv,427 deduplicated S1–S6 database records and title/abstract decisions.,523121
+validation/VALIDATION_REPORT.txt,Saved successful validation output.,2088
+validation/validate_release.py,Standard-library release consistency checker.,5068

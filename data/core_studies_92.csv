@@ -1,0 +1,93 @@
+﻿Workbook ID,Study,Ref. key,Year,Status,Primary role,Prov.,Attr.,Causal,Blast,Recovery,Identifier,Version,Source
+10,AgentPoison,ref12,2024,Peer-reviewed,Attack/failure,N,P,P,N,N,2407.12784,--,https://arxiv.org/abs/2407.12784
+11,Memory Injection Attacks via Query-Only Interaction (MINJA),ref14,2025,Peer-reviewed,Attack/failure,N,P,P,N,N,2503.03704,--,https://arxiv.org/abs/2503.03704
+12,Unveiling Privacy Risks in LLM Agent Memory (MEXTRA),ref13,2025,Peer-reviewed,Attack/failure,N,N,P,N,N,2502.13172,--,https://arxiv.org/abs/2502.13172
+13,"Poison Once, Exploit Forever (eTAMP)",ref39,2026,Preprint,Attack/failure,N,P,P,P,N,2604.02623,v2,https://arxiv.org/abs/2604.02623v2
+14,InjecMEM,ref15,2026,Peer-reviewed,Attack/failure,N,P,P,N,N,arXiv:2608.23471; COLM 2026,final,https://arxiv.org/abs/2608.23471
+15,MemoryGraft,ref82,2025,Preprint,Attack/failure,N,P,P,N,N,2512.16962,v1,https://arxiv.org/abs/2512.16962v1
+16,From Storage to Steering (memory control-flow attacks),ref83,2026,Preprint,Attack/failure,N,P,Y,P,N,2603.15125,v3,https://arxiv.org/abs/2603.15125v3
+17,Trojan Hippo Bench,ref41,2026,Workshop,Benchmark,N,P,Y,P,P,10.1145/3847352.3848090,final,https://doi.org/10.1145/3847352.3848090
+18,Hidden in Memory,ref17,2026,Preprint,Attack/failure,N,P,Y,P,P,2605.15338,v2,https://arxiv.org/abs/2605.15338v2
+19,From Untrusted Input to Trusted Memory (MPBench),ref16workshop,2026,Workshop,Benchmark,P,P,P,P,N,2606.04329;\newline 5cgg9yenCZ,v2,https://arxiv.org/abs/2606.04329v2
+20,MemMorph,ref40,2026,Preprint,Attack/failure,N,P,Y,P,N,2605.26154,v1,https://arxiv.org/abs/2605.26154v1
+21,Zombie Agents,ref38,2026,Workshop,Attack/failure,N,P,Y,P,P,arXiv:2602.15654; ICLR 2026 workshop,final,https://arxiv.org/abs/2602.15654
+22,No Attacker Needed,ref70,2026,Preprint,Attack/failure,P,P,P,Y,P,2604.01350,v1,https://arxiv.org/abs/2604.01350v1
+24,Visual Inception,ref43,2026,Peer-reviewed,Attack/failure,N,P,Y,N,P,10.18653/v1/2026.acl-long.954,final,https://doi.org/10.18653/v1/2026.acl-long.954
+26,Agent Smith,ref84,2024,Peer-reviewed,Attack/failure,N,P,P,Y,N,PMLR 235:16647--16672,--,
+29,Cross-Session Stored Prompt Injection,ref85,2026,Preprint,Attack/failure,P,P,P,P,P,2606.04425,v2,https://arxiv.org/abs/2606.04425v2
+30,ER-MIA,ref86,2026,Preprint,Attack/failure,N,P,P,N,N,2602.15344,v1,https://arxiv.org/abs/2602.15344v1
+31,MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents,ref87,2026,Peer-reviewed,Attack/failure,N,P,P,N,N,10.1145/3830454.3846674,final,https://doi.org/10.1145/3830454.3846674
+32,ShadowMerge,ref88,2026,Preprint,Attack/failure,P,P,P,P,N,2605.09033,v3,https://arxiv.org/abs/2605.09033v3
+33,MRMMIA,ref75,2026,Preprint,Attack/failure,N,N,N,N,N,2605.27825,v1,https://arxiv.org/abs/2605.27825v1
+34,VerificAgent,ref89,2025,Preprint,Defence/system,P,P,P,N,P,2506.02539,v3,https://arxiv.org/abs/2506.02539v3
+35,PROV-AGENT,ref76,2025,Peer-reviewed,Defence/system,Y,Y,P,P,P,2508.02866,--,https://arxiv.org/abs/2508.02866
+36,MemOS,ref90,2025,Preprint,Defence/system,Y,P,N,P,Y,2507.03724,v4,https://arxiv.org/abs/2507.03724v4
+37,MemLineage,ref36,2026,Preprint,Defence/system,Y,Y,P,Y,Y,2605.14421,v1,https://arxiv.org/abs/2605.14421v1
+38,Origin-Bound Authority with Machine-Checked Guarantees,ref18,2026,Preprint,Defence/system,Y,Y,P,P,P,2606.24322,v1,https://arxiv.org/abs/2606.24322v1
+39,MemAudit,ref55,2026,Preprint,Defence/system,P,Y,Y,P,P,2605.23723,v1,https://arxiv.org/abs/2605.23723v1
+40,Forensic Trajectory Signatures,ref56,2026,Preprint,Defence/system,N,Y,P,P,N,2606.30566,v3,https://arxiv.org/abs/2606.30566v3
+42,A-MemGuard,ref71,2025,Peer-reviewed,Defence/system,P,P,P,N,Y,ICML 2026 / PMLR 306,final,
+50,Collaborative Memory,ref73,2025,Preprint,Defence/system,Y,Y,N,Y,P,2505.18279,v1,https://arxiv.org/abs/2505.18279v1
+53,SuperLocalMemory,ref72,2026,Preprint,Defence/system,Y,Y,P,Y,Y,2603.02240,v1,https://arxiv.org/abs/2603.02240v1
+54,MEMSAD,ref74,2026,Preprint,Defence/system,P,P,N,N,N,2605.03482,v2,https://arxiv.org/abs/2605.03482v2
+55,Agentic Unlearning,ref77,2026,Preprint,Defence/system,P,P,P,Y,Y,2602.17692,v2,https://arxiv.org/abs/2602.17692v2
+59,Mem2ActBench,ref59acl,2026,Peer-reviewed,Benchmark,N,P,Y,N,N,\url{10.18653/v1/2026.acl-long.370},--,
+60,GATEMEM,ref60,2026,Preprint,Benchmark,P,Y,P,Y,Y,2606.18829,v1,https://arxiv.org/abs/2606.18829v1
+61,CIMemories,ref65,2025,Peer-reviewed,Benchmark,P,P,P,P,N,ICLR 2026 / arXiv:2511.14937,final,https://arxiv.org/abs/2511.14937
+62,PersistBench,ref64icml,2026,Peer-reviewed,Benchmark,P,P,P,N,Y,2602.01146;\newline ICML 2026,--,https://arxiv.org/abs/2602.01146
+65,Agent Security Bench (ASB),ref68,2025,Peer-reviewed,Benchmark,N,N,P,N,N,ICLR 2025 / arXiv:2410.02644,final,https://arxiv.org/abs/2410.02644
+66,MemSyco-Bench,ref66,2026,Workshop,Benchmark,N,P,Y,N,N,arXiv:2607.01071; NeurIPS 2026 PALM workshop,v3,https://arxiv.org/abs/2607.01071v3
+67,AgentLAB,ref67,2026,Peer-reviewed,Benchmark,P,P,P,P,N,ICML 2026 / PMLR 306,final,
+68,State Contamination in Memory-Augmented LLM Agents,ref78,2026,Preprint,Attack/failure,P,Y,Y,Y,P,2605.16746,v1,https://arxiv.org/abs/2605.16746v1
+69,ADAM: A Systematic Data Extraction Attack on Agent Memory,ref79,2026,Preprint,Attack/failure,N,N,P,N,N,2604.09747,v1,https://arxiv.org/abs/2604.09747v1
+70,Injection--Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defences in Stateful LLM Agents,ref80,2026,Preprint,Defence/system,N,N,Y,N,N,2605.08442,v6,https://arxiv.org/abs/2605.08442v6
+71,Towards Security-Auditable LLM Agents (Agent-BOM),ref81,2026,Preprint,Defence/system,Y,Y,Y,Y,N,2605.06812,v2,https://arxiv.org/abs/2605.06812v2
+72,MemEvoBench: Benchmarking Safety Risks from Memory Misevolution in LLM Agents,new72,2026,Preprint,Benchmark,P,P,P,P,P,arXiv:2604.15774,v2,https://arxiv.org/abs/2604.15774v2
+73,"Remembering More, Risking More: Longitudinal Safety Risks in Memory-Equipped LLM Agents",new73,2026,Preprint,Benchmark,P,Y,Y,P,N,arXiv:2605.17830,v1,https://arxiv.org/abs/2605.17830v1
+74,MEMMARK: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems,new74,2026,Peer-reviewed,Defence/system,Y,Y,P,P,N,Findings of EMNLP 2026,final,
+75,MemLeak: Diagnosing Information Leaks in Multimodal Agent Memory,new75,2026,Preprint,Benchmark,Y,P,Y,Y,Y,arXiv:2606.29788,v1,https://arxiv.org/abs/2606.29788v1
+76,Your Agent's Memories Are Not Its Own: Forged Reasoning Attacks on LLM Agent Memory and Defenses,new76,2026,Preprint,Attack/failure,N,P,P,N,P,arXiv:2607.05029,v1,https://arxiv.org/abs/2607.05029v1
+77,When Agents Remember Too Much: Memory Poisoning Attacks on Large Language Model Agents,new77,2026,Preprint,Attack/failure,N,P,P,P,P,arXiv:2607.06595,v1,https://arxiv.org/abs/2607.06595v1
+78,MemPoison: Uncovering Persistent Memory Threats and Structural Blind Spots in LLM Agents,new78,2026,Preprint,Benchmark,P,P,P,P,P,arXiv:2607.14651,v2,https://arxiv.org/abs/2607.14651v2
+79,Isolated but Exposed: Persistence-Based Memory Extraction Attack on LLM Agents,new79,2026,Preprint,Attack/failure,N,N,P,N,N,arXiv:2607.23444,v1,https://arxiv.org/abs/2607.23444v1
+80,MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair,new80,2026,Preprint,Benchmark,P,P,P,P,Y,arXiv:2607.27080,v1,https://arxiv.org/abs/2607.27080v1
+81,Memory Provenance Laundering in LLM Agents: A Non-Amplification Firewall for Persistent Memory,new81,2026,Preprint,Defence/system,Y,Y,P,P,N,arXiv:2607.29167,v1,https://arxiv.org/abs/2607.29167v1
+82,When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary,new82,2026,Preprint,Benchmark,P,Y,P,P,P,arXiv:2608.01679,v2,https://arxiv.org/abs/2608.01679v2
+83,Utility Under Attack: Agent Memory Poisoning and the Limits of Content Screening and Provenance Ranking,new83,2026,Preprint,Attack/failure,P,P,P,P,N,arXiv:2608.21230,v1,https://arxiv.org/abs/2608.21230v1
+84,Agent Zero Memory: Provenance-Aware Long-Term Memory for LLM Agents,new84,2026,Preprint,Defence/system,Y,Y,P,P,P,arXiv:2608.29606,v1,https://arxiv.org/abs/2608.29606v1
+85,Understanding Stage-Wise Utility-Risk Trade-offs in LLM Agent Memory (MemGauge),new85,2026,Preprint,Benchmark,P,P,P,P,P,arXiv:2608.30177,v1,https://arxiv.org/abs/2608.30177v1
+86,Agent Memory Is a Surface for Endogenous Authorization Laundering,new86,2026,Workshop,Attack/failure,P,Y,P,P,P,arXiv:2609.01836,v2,https://arxiv.org/abs/2609.01836v2
+87,Revoked but Still Authoritative: An Empirical Study of Revocation Enforcement in Agent-Memory Systems,new87,2026,Preprint,Defence/system,P,P,Y,P,Y,arXiv:2609.08258,v2,https://arxiv.org/abs/2609.08258v2
+88,BMA: Backchain Memory Attacks Create Unauthorized Control Paths in LLM Agents,new88,2026,Preprint,Attack/failure,P,P,Y,P,P,arXiv:2609.32186,v1,https://arxiv.org/abs/2609.32186v1
+89,Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents,new89,2026,Preprint,Attack/failure,P,P,P,Y,N,arXiv:2609.35576,v1,https://arxiv.org/abs/2609.35576v1
+90,MemLeak: Cross-User Semantic Leakage in Multi-Tenant AI Agent Memory,new90,2026,Workshop,Attack/failure,P,Y,P,Y,P,arXiv:2610.04195,v1,https://arxiv.org/abs/2610.04195v1
+91,Lineage-Aware Memory Governance: A Derivation-Gated Framework for Privacy-Preserving Column-Level Access Control in Enterprise AI Agents,new91,2026,Peer-reviewed,Defence/system,Y,Y,P,Y,N,10.1109/ACCESS.2026.3730363,final,https://doi.org/10.1109/ACCESS.2026.3730363
+92,What to Admit and How to Present: Governing Persistent Memory in LLM Agents,new92,2026,Preprint,Defence/system,P,P,P,P,P,arXiv:2610.11188,v1,https://arxiv.org/abs/2610.11188v1
+93,MemForm: Benchmarking Memory Formation Poisoning in LLM Agents,new93,2026,Preprint,Benchmark,P,P,P,P,N,arXiv:2610.14431,v2,https://arxiv.org/abs/2610.14431v2
+94,Whose Credential Is It? How Owner Attribution in Agent Memory Shapes Cross-User Account Misuse,new94,2026,Preprint,Attack/failure,P,Y,P,Y,P,arXiv:2610.25707,v1,https://arxiv.org/abs/2610.25707v1
+95,"More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LLM Agents",new95,2026,Preprint,Attack/failure,P,P,Y,Y,P,arXiv:2610.27406,v1,https://arxiv.org/abs/2610.27406v1
+96,PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust,new96,2026,Preprint,Defence/system,Y,Y,P,Y,P,arXiv:2610.28987,v1,https://arxiv.org/abs/2610.28987v1
+97,MemoryDojo: Benchmarking Poisoning Through LLM Agent Memory,new97,2026,Preprint,Benchmark,P,P,P,P,N,arXiv:2611.09721,v1,https://arxiv.org/abs/2611.09721v1
+98,"Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models",new98,2026,Preprint,Defence/system,Y,Y,P,P,Y,arXiv:2611.36401,v1,https://arxiv.org/abs/2611.36401v1
+99,Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents,new99,2026,Preprint,Attack/failure,Y,Y,Y,P,P,arXiv:2612.07857,v2,https://arxiv.org/abs/2612.07857v2
+100,One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents,new100,2026,Preprint,Defence/system,P,P,Y,Y,Y,arXiv:2612.13381,v1,https://arxiv.org/abs/2612.13381v1
+101,Memory Poisoning Attacks on Retrieval-Augmented Large Language Model Agents via Deceptive Semantic Reasoning,new101,2026,Peer-reviewed,Attack/failure,N,P,Y,P,N,10.1016/j.engappai.2026.113968,final,https://doi.org/10.1016/j.engappai.2026.113968
+102,Cognitive Autonomous Memory Security (CAMS) against Injection and Extraction Attacks in Long-Term Memory of AI Agents,new102,2026,Peer-reviewed,Defence/system,Y,Y,P,Y,P,10.1016/j.eij.2026.100983,final,https://doi.org/10.1016/j.eij.2026.100983
+103,How Memory Management Impacts LLM Agents: An Empirical Study of Experience-Following Behavior,new103,2026,Peer-reviewed,Attack/failure,N,N,Y,P,P,10.18653/v1/2026.acl-long.27,final,https://aclanthology.org/2026.acl-long.27/
+104,MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents,new104,2026,Peer-reviewed,Defence/system,Y,Y,P,P,N,10.18653/v1/2026.findings-acl.1408,final,https://aclanthology.org/2026.findings-acl.1408/
+105,MemIncept: Steering LLM Agents via Cooperative Stealthy Memory Injections,new105,2026,Peer-reviewed,Attack/failure,N,P,Y,P,N,ICML 2026 / PMLR 306,final,https://proceedings.mlr.press/v306/
+106,Detecting Clinical Discrepancies in Health Coaching Agents: A Dual-Stream Memory and Reconciliation Architecture,new106,2026,Preprint,Defence/system,Y,Y,P,P,P,2604.27045,v1,https://arxiv.org/abs/2604.27045
+107,When Not to Write Memory: Governing False Promotion from Correlated Agent Traces,new107,2026,Preprint,Defence/system,Y,Y,P,Y,N,2607.02579,v1,https://arxiv.org/abs/2607.02579
+108,MemSentry: A Framework for Detecting Persistent Memory Poisoning in Agentic AI,new108,2026,Preprint,Defence/system,P,Y,P,Y,P,2609.08747,v1,https://arxiv.org/abs/2609.08747
+109,Persistent Semantic Entities in Tool-Augmented LLM Systems,new109,2026,Peer-reviewed,Attack/failure,P,P,Y,Y,P,ICML 2026 / PMLR 306,final,https://proceedings.mlr.press/v306/
+110,FortMem: Secure Stateful Data Management for Long-Term LLM Agent Memory,new110,2026,Peer-reviewed,Defence/system,Y,P,P,Y,P,10.1145/3799682.3840872,final,https://doi.org/10.1145/3799682.3840872
+111,ClawVM: Harness-Managed Virtual Memory for Stateful Tool-Using LLM Agents,new111,2026,Workshop,Defence/system,Y,P,P,P,P,10.1145/3805621.3807648,final,https://doi.org/10.1145/3805621.3807648
+112,Poisoning LLM Agent Memory via Web Content,new112,2026,Peer-reviewed,Attack/failure,P,P,Y,P,N,10.1145/3833142.3833192,final,https://doi.org/10.1145/3833142.3833192
+113,A Neutrosophic Memory-Integrity Calculus for Contradiction-Preserving Persistent AI Agents,new113,2026,Peer-reviewed,Defence/system,Y,P,P,P,P,10.63689/2993-7159.1369,final,https://doi.org/10.63689/2993-7159.1369
+114,Failure-Gated Hierarchical Memory: Preventing Memory Pollution in Long-Horizon LLM Agents via Critic-Guided Write Control,new114,2026,Peer-reviewed,Defence/system,P,P,Y,P,P,10.1109/MLISE70044.2026.11607496,final,https://doi.org/10.1109/MLISE70044.2026.11607496
+115,OpenClaw in the Wild: Security Analysis of Autonomous Agents,new115,2026,Peer-reviewed,Attack/failure,P,P,P,Y,P,10.1109/JAS.2026.126209,final,https://doi.org/10.1109/JAS.2026.126209
+116,Temporal Dynamics of Memory Poisoning in Web3-Style LLM Agents,new116,2026,Peer-reviewed,Attack/failure,P,P,Y,Y,P,10.1109/ACCESS.2026.3693560,final,https://doi.org/10.1109/ACCESS.2026.3693560
+117,"Temporal Poisoning: A Non-Adversarial, Timing-Induced Instability in Long-Term Memory of LLM Agents",new117,2026,Peer-reviewed,Attack/failure,N,N,Y,P,P,10.1109/SERA69989.2026.11618645,final,https://doi.org/10.1109/SERA69989.2026.11618645
+118,"VAIL: Retrieval Authorizes Inspection, Not Use - Governed Memory for Long-Horizon Multi-Agent LLM Systems",new118,2026,Peer-reviewed,Defence/system,Y,Y,P,Y,Y,10.1109/BigDIA71496.2026.11684708,final,https://doi.org/10.1109/BigDIA71496.2026.11684708
+119,Cross-Session Memory Poisoning of AI Agents in Connected-Vehicle Security: Write-Time Filtering Costs Adaptation Under Concept Drift,new119,2026,Peer-reviewed,Attack/failure,P,P,Y,P,P,10.3390/info17111125,final,https://doi.org/10.3390/info17111125
+120,"HIM: A Human-Inspired Memory Loop for LLM Agents via Encoding, Consolidation, and Retrieval",new120,2026,Peer-reviewed,Defence/system,Y,Y,P,P,P,10.1109/IJCNN69854.2026.11728937,final,https://doi.org/10.1109/IJCNN69854.2026.11728937
